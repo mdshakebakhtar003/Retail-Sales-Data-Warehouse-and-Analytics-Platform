@@ -1,10 +1,10 @@
-# Retail Sales Data Warehouse & BI Analytics Platform
+# Retail Sales Data Warehouse & Analytics Platform
 
 [![Python](https://img.shields.io/badge/Python-3.11-blue.svg)](https://www.python.org/)
 [![Pandas](https://img.shields.io/badge/Pandas-2.0+-darkblue.svg)](https://pandas.pydata.org/)
 [![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-2.0+-red.svg)](https://www.sqlalchemy.org/)
 [![SQL](https://img.shields.io/badge/SQL-SQLite%20%7C%20MySQL%20%7C%20Postgres-orange.svg)](https://en.wikipedia.org/wiki/SQL)
-[![PowerBI](https://img.shields.io/badge/PowerBI-Dashboard-yellow.svg)](https://powerbi.microsoft.com/)
+
 
 An end-to-end data warehousing and business intelligence solution designed to clean, transform, and model retail sales transaction records into a SQL Data Warehouse (Star Schema) and build an interactive Power BI dashboard.
 
@@ -39,9 +39,7 @@ When asked *"Walk me through this project,"* you can explain it in **4 clear pha
   * `queries.sql`: Standard analytical queries to calculate core business KPIs.
 * **`notebooks/`**:
   * `exploratory_data_analysis.ipynb`: A clean Jupyter Notebook to query the SQL warehouse and visualize trends.
-* **`dashboard/`**:
-  * `dashboard_guide.md`: Step-by-step guide for Power BI setup, relationships, and **DAX measures**.
-  * `dashboard_mockup.png`: Visual design layout blueprint of the Executive Dashboard.
+
 
 ---
 
@@ -136,4 +134,4 @@ These queries run against the Star Schema tables using standard `JOIN` operation
 * **Designed a Star Schema data model** splitting transactional facts and dimension tables (`Dim_Customer`, `Dim_Product`, `Dim_Region`, `Dim_Date`) to optimize analytical querying.
 * **Implemented data cleaning using Pandas**, handling missing values, duplicate records, text standardization, and logical checks.
 * **Created business KPI reports in SQL** to extract monthly trends, profitability rates, and regional performances.
-* **Built dashboard mockups and DAX formulas** in Power BI to track performance trends, margins, and customer repeat purchase frequencies.
+
