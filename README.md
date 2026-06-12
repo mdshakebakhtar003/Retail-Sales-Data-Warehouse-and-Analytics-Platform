@@ -1,20 +1,17 @@
-# Retail Sales Data Warehouse & Analytics Platform
+# Retail Sales Data Warehouse and Analytics Platform
 
 [![Python](https://img.shields.io/badge/Python-3.11-blue.svg)](https://www.python.org/)
 [![Pandas](https://img.shields.io/badge/Pandas-2.0+-darkblue.svg)](https://pandas.pydata.org/)
 [![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-2.0+-red.svg)](https://www.sqlalchemy.org/)
 [![SQL](https://img.shields.io/badge/SQL-SQLite%20%7C%20MySQL%20%7C%20Postgres-orange.svg)](https://en.wikipedia.org/wiki/SQL)
 
+An end-to-end data warehousing and business intelligence solution designed to clean, transform, and model retail sales transaction records into a SQL Data Warehouse (Star Schema) and analyzed it.
 
-An end-to-end data warehousing and business intelligence solution designed to clean, transform, and model retail sales transaction records into a SQL Data Warehouse (Star Schema) and build an interactive Power BI dashboard.
 
-This project is structured specifically to be **easy to run, test, and explain in technical interviews**.
 
 ---
 
-## 🚀 How to Explain this Project in an Interview
-
-When asked *"Walk me through this project,"* you can explain it in **4 clear phases**:
+**4 clear phases**:
 
 1. **Extraction (Data Source)**:
    * We start with a raw flat file (`data/raw_retail_sales.csv`) containing over **50,000 transaction records**.
@@ -128,7 +125,7 @@ These queries run against the Star Schema tables using standard `JOIN` operation
 
 ---
 
-## 💼 Resume Highlights (Ready for Interviews)
+## 💼 Project Highlights 
 
 * **Developed end-to-end data warehousing system** by building a Python ETL pipeline to process 50,000+ retail sales records.
 * **Designed a Star Schema data model** splitting transactional facts and dimension tables (`Dim_Customer`, `Dim_Product`, `Dim_Region`, `Dim_Date`) to optimize analytical querying.
